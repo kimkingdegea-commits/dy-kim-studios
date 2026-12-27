@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimkingdegea-commits.github.io/dy-kim-studios/sitemap.xml
