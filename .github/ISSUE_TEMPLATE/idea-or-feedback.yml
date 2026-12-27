@@ -1,0 +1,25 @@
+name: Studio idea or feedback
+description: Share a suggestion, resource idea, or website feedback.
+title: "[Community] "
+labels: ["community"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to share?
+      options:
+        - Video or documentary idea
+        - Animation or story idea
+        - Free resource suggestion
+        - Website feedback
+        - Collaboration idea
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell us more
+      description: Keep it respectful. Do not post private information.
+      placeholder: Share your idea or feedback...
+    validations:
+      required: true
