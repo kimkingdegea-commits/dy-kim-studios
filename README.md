@@ -1,25 +1,30 @@
 # DY KIM STUDIOS
 
-A responsive static website built with plain HTML, CSS and JavaScript. No build step, paid API or framework is required.
+A responsive static website built with plain HTML, CSS and JavaScript. No build step, paid API, or Freebuff dependency is used.
 
-## Publish with GitHub Pages
+## Live website
 
-1. Open this repository's Settings → Pages.
-2. Under Build and deployment, choose Deploy from a branch.
-3. Select branch main and folder /(root), then click Save.
-4. Wait for GitHub Pages to finish deploying. Expected address: https://kimkingdegea-commits.github.io/dy-kim-studios/
+https://kimkingdegea-commits.github.io/dy-kim-studios/
 
 ## Included
 
 - Responsive black-and-gold studio landing page.
 - Links to DY KIM DOCUMENTARIES and DY KIM ANIMATIONS.
-- Resource vault preview with client-side search and category filters.
+- Resource vault with three real, free Markdown downloads:
+  - downloads/documentary-master-prompt.md
+  - downloads/animation-story-master-prompt.md
+  - downloads/creator-workflow-checklist.md
+- Client-side resource search and category filters.
 - Mobile navigation and studio/about sections.
 
-## Not operational in this static version
+## Publish with GitHub Pages
 
-The resource cards are previews, not real downloadable files. Uploading files, contributor approval, community accounts, comments, ratings, moderation, a private owner dashboard, and an automatically updating YouTube feed require additional services or a backend. This GitHub Pages version does not provide those functions. Keep large MP4 files on a suitable video/file host rather than committing them to this repository.
+Repository Settings → Pages → Deploy from a branch → main → /(root).
 
-To add a downloadable resource later, add the file to a folder such as downloads/ and add a download link in index.html. GitHub repository size and bandwidth limits apply.
+## Current limitations
+
+This is a static GitHub Pages website. The downloads are live files, but user accounts, contributor approval, file uploads from the public, comments, ratings, moderation, a private owner dashboard, and an automatically updating YouTube feed are not implemented. Those features require a backend and authentication. Large MP4 files should be hosted on a suitable video/file service rather than committed to this repository.
+
+To add another download, add its file under downloads/ and create a matching link in the resource section of index.html.
 
 Tagline: Stories. Imagination. Creativity.
